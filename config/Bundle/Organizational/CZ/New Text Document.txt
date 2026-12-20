@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<catalog>
-  <book id="101" available="true">
-    <title>Clean Data</title>
-    <author>Maya Nair</author>
-    <price currency="INR">499</price>
-  </book>
-</catalog>
