@@ -6,3 +6,5 @@
     <price currency="INR">499</price>
   </book>
 </catalog>
+my name is govinda
+my name is pragati
