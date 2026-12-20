@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 my name is pragati
+=======
+my name is govinda
+>>>>>>> 49427345436f0d85f2bd6292918cf19f3383f44db411f9ccca45082a89f5c6fb
