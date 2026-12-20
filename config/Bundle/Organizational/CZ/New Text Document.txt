@@ -6,7 +6,12 @@
     <price currency="INR">499</price>
   </book>
 </catalog>
+<<<<<<< HEAD
 my name is pragati Jadhav
 I am working in persistent
 my name is govinda jagtap
 govinda is sailpoint developer
+=======
+my name is pragati jadhav
+I am java developer
+>>>>>>> f0779d05f92c023fe070b920b978bac1d24352f622c1c0651f73aa94e09d1b37
