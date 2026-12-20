@@ -6,6 +6,7 @@
     <price currency="INR">499</price>
   </book>
 </catalog>
+<<<<<<< HEAD
 my name is pragati Jadhav
 I am working in persistent
 my name is govinda jagtap
@@ -13,3 +14,17 @@ govinda is sailpoint developer
 my name is pragati jadhav
 I am java developer
 govinda joind persistent on 28 aug
+=======
+
+my name is pragati jadhav
+I am java developer
+
+my name is pragati Jadhav
+I am working in persistent
+my name is govinda jagtap
+
+I joined coginzant on 23 july 2022
+
+
+
+>>>>>>> c45979a075645b0580edf1e1cc6acfd85f92fd947a2042b768b623b4859d349f
